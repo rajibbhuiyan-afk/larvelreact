@@ -62,6 +62,22 @@ export const events = [
     image: "/assets/frontend_assets/img/about-3.jpg",
     description:
       "বৃত্তি পরীক্ষার মাধ্যমে শিক্ষার্থীরা নিজেদের প্রস্তুতি ও অর্জিত জ্ঞান যাচাই করার সুযোগ পায়।",
+    gallery: [
+      {
+        year: "2025",
+        images: [
+          "/assets/frontend_assets/img/events/bitti/IMG_4185.jpg",
+          "/assets/frontend_assets/img/events/bitti/IMG_4195.jpg"
+        ]
+      },
+      {
+        year: "2024",
+        images: [
+          // "/assets/frontend_assets/img/events/bitti/IMG_3881.jpg",
+          // "/assets/frontend_assets/img/events/bitti/IMG_3843.jpg"
+        ]
+      }
+    ]
   },
   {
     slug: "class-party",
