@@ -35,55 +35,76 @@ export const events = [
     slug: "book-festival",
     title: "বই উৎসব",
     category: "প্রাতিষ্ঠানিক অনুষ্ঠান",
-    image: "/assets/frontend_assets/img/carousel-1.jpg",
+    image: "/assets/frontend_assets/img/events/book/IMG_9003.JPG",
     description:
       "নতুন শিক্ষাবর্ষে শিক্ষার্থীদের হাতে নতুন বই তুলে দিয়ে পড়াশোনার প্রতি আগ্রহী করে তোলা হয়।",
+    gallery: [
+      {
+        year: "2025",
+        images: [
+          "/assets/frontend_assets/img/events/book/IMG_9003.JPG",          
+          "/assets/frontend_assets/img/events/book/IMG_8991.JPG"
+        ]
+      }      
+    ]
   },
   {
     slug: "annual-sports",
     title: "বার্ষিক ক্রীড়া প্রতিযোগিতা",
     category: "প্রাতিষ্ঠানিক অনুষ্ঠান",
-    image: "/assets/frontend_assets/img/classes-2.jpg",
+    image: "/assets/frontend_assets/img/events/sport/IMG_3673.jpg",
     description:
       "বার্ষিক ক্রীড়া প্রতিযোগিতায় শিক্ষার্থীরা বিভিন্ন খেলাধুলায় অংশ নিয়ে দলগত মনোভাব ও আনন্দ ভাগ করে নেয়।",
+    gallery: [
+      {
+        year: "2025",
+        images: [
+          "/assets/frontend_assets/img/events/sport/IMG_3652.jpg",          
+          "/assets/frontend_assets/img/events/sport/IMG_3673.jpg",
+          "/assets/frontend_assets/img/events/sport/IMG_3715.jpg"
+        ]
+      }      
+    ]
   },
   {
     slug: "study-tour",
     title: "শিক্ষা সফর",
     category: "প্রাতিষ্ঠানিক অনুষ্ঠান",
-    image: "/assets/frontend_assets/img/carousel-3.jpeg",
+    image: "/assets/frontend_assets/img/events/picnic/IMG_1341.JPG",
     description:
       "শিক্ষা সফরে শ্রেণিকক্ষের বাইরের পরিবেশ থেকে শেখার এবং সহপাঠীদের সঙ্গে অভিজ্ঞতা ভাগ করার সুযোগ তৈরি হয়।",
+    gallery: [
+      {
+        year: "2025",
+        images: [
+          "/assets/frontend_assets/img/events/picnic/IMG_1341.JPG",          
+          "/assets/frontend_assets/img/events/picnic/IMG_0994.jpg"
+        ]
+      }      
+    ]
   },
   {
     slug: "scholarship-exam",
     title: "বৃত্তি পরীক্ষা",
     category: "প্রাতিষ্ঠানিক অনুষ্ঠান",
-    image: "/assets/frontend_assets/img/about-3.jpg",
+    image: "/assets/frontend_assets/img/events/bitti/IMG_4195.jpg",
     description:
       "বৃত্তি পরীক্ষার মাধ্যমে শিক্ষার্থীরা নিজেদের প্রস্তুতি ও অর্জিত জ্ঞান যাচাই করার সুযোগ পায়।",
     gallery: [
       {
         year: "2025",
         images: [
-          "/assets/frontend_assets/img/events/bitti/IMG_4185.jpg",
+          "/assets/frontend_assets/img/events/bitti/IMG_4185.jpg",          
           "/assets/frontend_assets/img/events/bitti/IMG_4195.jpg"
         ]
-      },
-      {
-        year: "2024",
-        images: [
-          // "/assets/frontend_assets/img/events/bitti/IMG_3881.jpg",
-          // "/assets/frontend_assets/img/events/bitti/IMG_3843.jpg"
-        ]
-      }
+      }      
     ]
   },
   {
     slug: "class-party",
     title: "ক্লাস পার্টি",
     category: "প্রাতিষ্ঠানিক অনুষ্ঠান",
-    image: "/assets/frontend_assets/img/carousel-2.jpg",
+    image: "/assets/frontend_assets/img/events/class-party/IMG_4177.jpg",
     description:
       "ক্লাস পার্টিতে শিক্ষার্থীরা সহপাঠীদের সঙ্গে আনন্দময় সময় কাটায় এবং সৃজনশীল কার্যক্রমে অংশ নেয়।",
     gallery: [
